@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes Mail — 個人郵件自動化代理</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Helvetica Neue", "Noto Sans TC", sans-serif;
+         max-width: 46rem; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.75; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  .sub { opacity: .65; margin-top: 0; }
+  code { background: rgba(127,127,127,.15); padding: .1rem .35rem; border-radius: 4px; }
+  footer { margin-top: 3rem; font-size: .875rem; opacity: .65; }
+</style>
+</head>
+<body>
+<h1>Hermes Mail</h1>
+<p class="sub">個人郵件自動化代理 · Personal mail automation agent</p>
+
+<p><strong>Hermes Mail</strong> 是一套自架的個人自動化工具，由單一使用者（帳號擁有者）在自有裝置上執行。
+它透過 Google Gmail API 代替使用者完成兩件事：</p>
+
+<ul>
+  <li>以使用者指定的 Gmail 帳號<strong>寄送郵件</strong>（例如回覆廠商、寄送通知）</li>
+  <li><strong>讀取該帳號的收件匣</strong>，產生每日摘要，讓使用者不必手動翻信</li>
+</ul>
+
+<p>本工具<strong>不是</strong>對外提供的服務：沒有註冊、沒有其他使用者、不安裝在任何第三方伺服器上。</p>
+
+<h2>使用的 Google 權限</h2>
+<ul>
+  <li><code>gmail.readonly</code> — 讀取郵件以產生摘要</li>
+  <li><code>gmail.send</code> — 代替使用者寄送郵件</li>
+  <li><code>gmail.modify</code> — 標記已讀／加上標籤，避免重複處理</li>
+</ul>
+
+<h2>資料處理</h2>
+<p>所有郵件內容僅在使用者自己的電腦上處理與保存，不傳送至任何第三方服務，
+不用於廣告、不用於訓練模型、不與他人分享。詳見
+<a href="./privacy.html">隱私權政策</a>。</p>
+
+<footer>
+  聯絡方式：<a href="mailto:pinkvitara2002@gmail.com">pinkvitara2002@gmail.com</a><br>
+  最後更新：2026-12-03
+</footer>
+</body>
+</html>
